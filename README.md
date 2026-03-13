@@ -4,9 +4,22 @@ Application web de gestion des rendez-vous médicaux développée avec Laravel.
 
 ## Fonctionnalités
 
-- **Espace Patient** : Recherche de médecins par spécialité, prise de rendez-vous en ligne, consultation de l'historique, annulation des rendez-vous.
-- **Espace Médecin** : Gestion des disponibilités (créneaux), confirmation/refus des rendez-vous, suivi des consultations.
-- **Espace Administrateur** : Gestion des spécialités, supervision des médecins et patients, consultation de tous les rendez-vous.
+- **Espace Patient**
+  - Recherche de médecins par spécialité
+  - Prise de rendez-vous en ligne
+  - Consultation de l'historique des rendez-vous
+  - Annulation de rendez-vous
+  - Réception automatique d'un email de confirmation lorsque le rendez-vous est confirmé par le médecin
+
+- **Espace Médecin**
+  - Gestion des disponibilités (créneaux horaires)
+  - Confirmation ou refus des rendez-vous
+  - Suivi des consultations
+
+- **Espace Administrateur**
+  - Gestion des spécialités médicales
+  - Supervision des médecins et patients
+  - Consultation de tous les rendez-vous
 
 ## Technologies utilisées
 
@@ -14,9 +27,10 @@ Application web de gestion des rendez-vous médicaux développée avec Laravel.
 - **Frontend** : Blade, TailwindCSS, JavaScript
 - **Base de données** : MySQL
 - **Authentification** : Laravel Breeze
+- **Notifications email** : SMTP (Gmail) avec Mailable
 
 ## Installation
 
-1. Cloner le dépôt
+1. Cloner le dépôt :
 ```bash
 git clone https://github.com/kawtarherra212/GESTION-RDV-MEDECINS.git
